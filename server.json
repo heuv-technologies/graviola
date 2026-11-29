@@ -3,7 +3,7 @@
   "name": "io.github.heuv-technologies/graviola",
   "title": "Graviola",
   "description": "OAuth or API-key MCP for AI people search, contact data and outreach; Heuv Technologies.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://graviola.dev",
   "icons": [
     {
