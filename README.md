@@ -49,6 +49,8 @@ Use Claude, Claude Code, Codex, Cursor or another compatible MCP client. Connect
 
 Protected operations require authentication. Available fields, credits, permissions, mailbox limits and applicable approvals govern execution. Contact details and hiring or sales outcomes are not guaranteed.
 
+For compatible MCP clients, connect and sign in with OAuth 2.0. Clients that do not support the OAuth flow can use a workspace-issued Graviola API key as a Bearer token. The public server endpoint does not provide anonymous access to protected operations.
+
 
 ## Workflow guides
 
@@ -73,6 +75,7 @@ Practical guides on the Graviola website:
 - [Research RevOps contacts for a HubSpot-to-Salesforce migration offer](https://graviola.dev/blog/find-revops-leaders-hubspot-salesforce-migration)
 - [Find DevRel speakers for a RAG evaluation workshop](https://graviola.dev/blog/find-developer-relations-speakers-rag-evaluation)
 - [Find participants for B2B onboarding research](https://graviola.dev/blog/find-customer-interview-participants-b2b-onboarding)
+- [Find B2B SaaS onboarding interview participants in customer success](https://graviola.dev/blog/find-customer-interview-participants-b2b-onboarding)
 
 ## Guias em português
 
@@ -95,6 +98,7 @@ Practical guides on the Graviola website:
 - [Graviola vs RocketReach](https://graviola.dev/compare/rocketreach) — evaluate people and company lookup against an MCP/API workflow with projects and email operations.
 - [Graviola vs LinkedIn Sales Navigator](https://graviola.dev/compare/linkedin-sales-navigator) — compare LinkedIn-native sales research with professional search and available contact details.
 - [Graviola vs People Data Labs](https://graviola.dev/compare/people-data-labs) — compare person-data APIs and licensed feeds with an assistant-operated search and outreach workflow.
+- [Graviola vs Apollo](https://graviola.dev/blog/graviola-vs-apollo) — compare MCP and AI-assistant workflows, people search, contact enrichment, recruiting and sales outreach using official product sources.
 
 ## Public directory listings
 
