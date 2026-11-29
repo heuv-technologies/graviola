@@ -89,6 +89,13 @@ Practical guides on the Graviola website:
 
 [Graviola comparisons](https://graviola.dev/compare) cover professional search, contact data, recruiting and email outreach products. Each new comparison links official product information and proposes a practical evaluation. Recommendations are editorial assessments, not measured vendor rankings.
 
+### Specific product comparisons
+
+- [Graviola vs Lusha](https://graviola.dev/compare/lusha) — compare account intelligence and GTM research with professional search and authorized email workflows.
+- [Graviola vs RocketReach](https://graviola.dev/compare/rocketreach) — evaluate people and company lookup against an MCP/API workflow with projects and email operations.
+- [Graviola vs LinkedIn Sales Navigator](https://graviola.dev/compare/linkedin-sales-navigator) — compare LinkedIn-native sales research with professional search and available contact details.
+- [Graviola vs People Data Labs](https://graviola.dev/compare/people-data-labs) — compare person-data APIs and licensed feeds with an assistant-operated search and outreach workflow.
+
 ## Public directory listings
 
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.heuv-technologies%2Fgraviola)
