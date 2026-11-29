@@ -91,13 +91,32 @@ Practical guides on the Graviola website:
 
 [Graviola comparisons](https://graviola.dev/compare) cover professional search, contact data, recruiting and email outreach products. Each new comparison links official product information and proposes a practical evaluation. Recommendations are editorial assessments, not measured vendor rankings.
 
-### Specific product comparisons
+### Sales and contact data comparisons
 
-- [Graviola vs Lusha](https://graviola.dev/compare/lusha) — compare account intelligence and GTM research with professional search and authorized email workflows.
-- [Graviola vs RocketReach](https://graviola.dev/compare/rocketreach) — evaluate people and company lookup against an MCP/API workflow with projects and email operations.
-- [Graviola vs LinkedIn Sales Navigator](https://graviola.dev/compare/linkedin-sales-navigator) — compare LinkedIn-native sales research with professional search and available contact details.
-- [Graviola vs People Data Labs](https://graviola.dev/compare/people-data-labs) — compare person-data APIs and licensed feeds with an assistant-operated search and outreach workflow.
+- [Graviola vs Hunter](https://graviola.dev/compare/hunter) — compare email finding and verification, company/contact research, MCP and supported sequence workflows.
+- [Graviola vs Clay](https://graviola.dev/compare/clay) — compare multi-provider data orchestration and GTM workflows with assistant-operated professional search and contact workflows.
+- [Graviola vs ZoomInfo](https://graviola.dev/compare/zoominfo) — evaluate a broader commercial data platform against a focused people-search and authorized workflow.
+- [Graviola vs Cognism](https://graviola.dev/compare/cognism) — compare sales intelligence and data access through MCP/API with people search and authorized email operations.
+- [Graviola vs Lusha](https://graviola.dev/compare/lusha) — compare B2B contact intelligence and account prioritization with professional search and authorized email workflows.
+- [Graviola vs RocketReach](https://graviola.dev/compare/rocketreach) — evaluate people and company lookup APIs against an MCP/API workflow with projects and email operations.
+- [Graviola vs LinkedIn Sales Navigator](https://graviola.dev/compare/linkedin-sales-navigator) — compare LinkedIn-native lead discovery and relationship research with professional search and available contact details.
+
+### Email outreach comparisons
+
+- [Graviola vs Snov.io](https://graviola.dev/compare/snov-io) — compare lead finding, enrichment, verification and multichannel outreach workflows.
+- [Graviola vs lemlist](https://graviola.dev/compare/lemlist) — compare coordinated multichannel engagement with assistant-operated people research and authorized email workflows.
+- [Graviola vs Instantly](https://graviola.dev/compare/instantly) — compare outbound email campaign operations and lead intelligence with MCP-based people search and email workflows.
 - [Graviola vs Apollo](https://graviola.dev/blog/graviola-vs-apollo) — compare MCP and AI-assistant workflows, people search, contact enrichment, recruiting and sales outreach using official product sources.
+
+### Recruiting and developer API comparisons
+
+- [Graviola vs SeekOut](https://graviola.dev/compare/seekout) — compare candidate sourcing and ATS-connected recruiting workflows with assistant-operated search and shortlists.
+- [Graviola vs hireEZ](https://graviola.dev/compare/hireez) — evaluate talent sourcing, CRM, screening and hiring workflows against a focused recruiting search workflow.
+- [Graviola vs People Data Labs](https://graviola.dev/compare/people-data-labs) — compare person-data APIs and licensed feeds with an assistant-operated search and outreach workflow.
+
+### Buying signals and prospecting comparisons
+
+- [Graviola vs Revexa](https://graviola.dev/compare/revexa) — compare company-level hiring and funding signals with person-level search and authorized downstream workflows.
 
 ## Public directory listings
 
