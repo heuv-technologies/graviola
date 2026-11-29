@@ -2,9 +2,16 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.heuv-technologies/graviola",
   "title": "Graviola",
-  "description": "Heuv Technologies: people search, available contact data and authorized email outreach for your AI.",
+  "description": "OAuth or API-key MCP for AI people search, contact data and outreach; Heuv Technologies.",
   "version": "1.0.0",
   "websiteUrl": "https://graviola.dev",
+  "icons": [
+    {
+      "src": "https://mcp.graviola.dev/graviola-mcp.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/heuv-technologies/graviola",
     "source": "github"
