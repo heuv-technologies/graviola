@@ -74,7 +74,6 @@ Practical guides on the Graviola website:
 - [Find podcast guests with usage-based SaaS pricing experience](https://graviola.dev/blog/find-podcast-guests-usage-based-pricing)
 - [Research RevOps contacts for a HubSpot-to-Salesforce migration offer](https://graviola.dev/blog/find-revops-leaders-hubspot-salesforce-migration)
 - [Find DevRel speakers for a RAG evaluation workshop](https://graviola.dev/blog/find-developer-relations-speakers-rag-evaluation)
-- [Find participants for B2B onboarding research](https://graviola.dev/blog/find-customer-interview-participants-b2b-onboarding)
 - [Find B2B SaaS onboarding interview participants in customer success](https://graviola.dev/blog/find-customer-interview-participants-b2b-onboarding)
 
 ## Guias em português
