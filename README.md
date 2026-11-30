@@ -138,6 +138,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 ## Public directory listings
 
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.heuv-technologies%2Fgraviola)
+- [Graviola on The MCP Index](https://mcp.kymatalabs.com/s/io-github-heuv-technologies-graviola) — directory profile, current version and index-specific position.
 - [Graviola on Glama — Heuv Technologies](https://glama.ai/mcp/connectors/io.github.heuv-technologies/graviola)
 - [Graviola on Product Hunt](https://www.producthunt.com/products/graviola)
 - [Graviola on Gate of AI](https://gateofai.com/community-tools/graviola/)
