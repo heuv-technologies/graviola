@@ -63,7 +63,7 @@ Some directories may still show the separate legacy identity `io.github.tonipcv/
 
 Practical guides on the Graviola website:
 
-- [Find VC investor contacts with your own AI](https://graviola.dev/blog/find-vc-investor-contacts-with-ai)
+- [How to Find Investors for Your Startup with AI](https://graviola.dev/blog/find-vc-investor-contacts-with-ai): Shortlist funds by market, stage and geography, review professional evidence and prepare authorized outreach. Graviola does not guarantee investor interest or funding.
 - [Find podcast guests and prepare outreach](https://graviola.dev/blog/podcast-guest-outreach-with-ai)
 - [Find early customers with AI-assisted prospecting](https://graviola.dev/blog/first-customers-outbound-with-ai)
 
