@@ -88,6 +88,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Research RevOps contacts for a HubSpot-to-Salesforce migration offer](https://graviola.dev/blog/find-revops-leaders-hubspot-salesforce-migration)
 - [Find DevRel speakers for a RAG evaluation workshop](https://graviola.dev/blog/find-developer-relations-speakers-rag-evaluation)
 - [Find B2B SaaS onboarding interview participants in customer success](https://graviola.dev/blog/find-customer-interview-participants-b2b-onboarding)
+- [How to find fraud analytics engineers for a fintech team in Brazil](docs/hire-fraud-analytics-engineers-fintech-brazil.md) — prepare a five-profile shortlist using supported filters, evidence review and job-related criteria.
 
 ## Guias em português
 
@@ -99,6 +100,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Buscar candidatos com sua própria IA via MCP](docs/pt-br/buscar-candidatos-com-ia-mcp.md)
 - [Pesquisar contatos de investidores e convidados de podcasts](docs/pt-br/pesquisar-investidores-e-podcasts.md)
 - [Usar MCP para encontrar profissionais e enriquecer leads B2B com IA](https://graviola.dev/blog/como-usar-mcp-para-enriquecimento-de-leads-b2b)
+- [Como encontrar engenheiros de analytics de fraude para uma fintech no Brasil](docs/pt-br/contratar-engenheiro-analytics-fraude-fintech-brasil.md) — busca limitada, revisão de evidências e shortlist profissional.
 
 ## Compare workflows
 
