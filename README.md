@@ -25,7 +25,7 @@ Show my Graviola workspace, available credits and projects.
 Do not run searches or send emails yet.
 ```
 
-[Connection guide](docs/connect.md) · [Gemini CLI setup and people-search guide](docs/gemini-cli.md) · [MCP connection diagnostics](docs/mcp-authentication-diagnostics.md) · [Workflow prompts](docs/workflows.md) · [REST API example](examples/usage.sh) · [People data and outreach tutorial](docs/people-data-for-your-ai.md) · [Python workspace example](examples/workspace_readonly.py)
+[Connection guide](docs/connect.md) · [Codex CLI setup (English)](docs/codex-cli.md) · [Conectar Codex CLI (Português)](docs/pt-br/conectar-graviola-codex-cli.md) · [Gemini CLI setup and people-search guide](docs/gemini-cli.md) · [MCP connection diagnostics](docs/mcp-authentication-diagnostics.md) · [Workflow prompts](docs/workflows.md) · [REST API example](examples/usage.sh) · [People data and outreach tutorial](docs/people-data-for-your-ai.md) · [Python workspace example](examples/workspace_readonly.py)
 
 ## What you can build
 
@@ -63,11 +63,17 @@ Some directories may still show the separate legacy identity `io.github.tonipcv/
 
 Practical guides on the Graviola website:
 
+For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official MCP connection documentation](https://graviola.dev/docs/connect-your-ai).
+
 - [How to Find Investors for Your Startup with AI](https://graviola.dev/blog/find-vc-investor-contacts-with-ai): Shortlist funds by market, stage and geography, review professional evidence and prepare authorized outreach. Graviola does not guarantee investor interest or funding.
 - [Find podcast guests and prepare outreach](https://graviola.dev/blog/podcast-guest-outreach-with-ai)
 - [Find early customers with AI-assisted prospecting](https://graviola.dev/blog/first-customers-outbound-with-ai)
 
 - [People search MCP tutorial](https://graviola.dev/blog/people-search-mcp-tutorial)
+- [Connect Graviola MCP to Cline with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cline)
+- [Conectar o MCP do Graviola ao Cline com OAuth (Português)](https://graviola.dev/blog/conectar-graviola-cline-mcp-oauth)
+- [Connect Graviola MCP to OpenAI Codex CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-codex-cli)
+- [Conectar o MCP do Graviola ao OpenAI Codex CLI com OAuth (Português)](https://graviola.dev/blog/conectar-graviola-mcp-codex-cli)
 - [People search REST API workflow](https://graviola.dev/blog/people-search-api-workflow)
 - [Contact enrichment and work email statuses](https://graviola.dev/blog/contact-enrichment-work-email-guide)
 - [Email sequence preparation and reply review](https://graviola.dev/blog/ai-email-sequence-tutorial)
