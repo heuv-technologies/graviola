@@ -101,6 +101,7 @@ Practical guides on the Graviola website:
 ### Sales and contact data comparisons
 
 - [Graviola vs Hunter](https://graviola.dev/compare/hunter) — compare email finding and verification, company/contact research, MCP and supported sequence workflows.
+- [Graviola vs Prospeo](https://graviola.dev/blog/graviola-vs-prospeo) — compare people search, available contact data, MCP, CRM and the workflow from search to authorized outreach.
 - [Graviola vs Clay](https://graviola.dev/compare/clay) — compare multi-provider data orchestration and GTM workflows with assistant-operated professional search and contact workflows.
 - [Graviola vs ZoomInfo](https://graviola.dev/compare/zoominfo) — evaluate a broader commercial data platform against a focused people-search and authorized workflow.
 - [Graviola vs Cognism](https://graviola.dev/compare/cognism) — compare sales intelligence and data access through MCP/API with people search and authorized email operations.
@@ -117,6 +118,7 @@ Practical guides on the Graviola website:
 
 ### Recruiting and developer API comparisons
 
+- [Graviola vs Juicebox](https://graviola.dev/blog/graviola-vs-juicebox) — compare recruiting and sales workflows, MCP access, contact credits, CRM integrations and plan costs.
 - [Graviola vs SeekOut](https://graviola.dev/compare/seekout) — compare candidate sourcing and ATS-connected recruiting workflows with assistant-operated search and shortlists.
 - [Graviola vs hireEZ](https://graviola.dev/compare/hireez) — evaluate talent sourcing, CRM, screening and hiring workflows against a focused recruiting search workflow.
 - [Graviola vs People Data Labs](https://graviola.dev/compare/people-data-labs) — compare person-data APIs and licensed feeds with an assistant-operated search and outreach workflow.
