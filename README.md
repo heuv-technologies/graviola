@@ -68,6 +68,8 @@ Practical guides on the Graviola website:
 - [Find early customers with AI-assisted prospecting](https://graviola.dev/blog/first-customers-outbound-with-ai)
 
 - [People search MCP tutorial](https://graviola.dev/blog/people-search-mcp-tutorial)
+- [Connect Graviola MCP to Cline with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cline)
+- [Conectar o MCP do Graviola ao Cline com OAuth (Português)](https://graviola.dev/blog/conectar-graviola-cline-mcp-oauth)
 - [People search REST API workflow](https://graviola.dev/blog/people-search-api-workflow)
 - [Contact enrichment and work email statuses](https://graviola.dev/blog/contact-enrichment-work-email-guide)
 - [Email sequence preparation and reply review](https://graviola.dev/blog/ai-email-sequence-tutorial)
