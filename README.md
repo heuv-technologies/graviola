@@ -70,6 +70,8 @@ Practical guides on the Graviola website:
 - [People search MCP tutorial](https://graviola.dev/blog/people-search-mcp-tutorial)
 - [Connect Graviola MCP to Cline with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cline)
 - [Conectar o MCP do Graviola ao Cline com OAuth (Português)](https://graviola.dev/blog/conectar-graviola-cline-mcp-oauth)
+- [Connect Graviola MCP to OpenAI Codex CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-codex-cli)
+- [Conectar o MCP do Graviola ao OpenAI Codex CLI com OAuth (Português)](https://graviola.dev/blog/conectar-graviola-mcp-codex-cli)
 - [People search REST API workflow](https://graviola.dev/blog/people-search-api-workflow)
 - [Contact enrichment and work email statuses](https://graviola.dev/blog/contact-enrichment-work-email-guide)
 - [Email sequence preparation and reply review](https://graviola.dev/blog/ai-email-sequence-tutorial)
