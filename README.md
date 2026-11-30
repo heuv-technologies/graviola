@@ -63,6 +63,8 @@ Some directories may still show the separate legacy identity `io.github.tonipcv/
 
 Practical guides on the Graviola website:
 
+For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official MCP connection documentation](https://graviola.dev/docs/connect-your-ai).
+
 - [Find VC investor contacts with your own AI](https://graviola.dev/blog/find-vc-investor-contacts-with-ai)
 - [Find podcast guests and prepare outreach](https://graviola.dev/blog/podcast-guest-outreach-with-ai)
 - [Find early customers with AI-assisted prospecting](https://graviola.dev/blog/first-customers-outbound-with-ai)
