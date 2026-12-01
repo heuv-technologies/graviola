@@ -25,7 +25,7 @@ Show my Graviola workspace, available credits and projects.
 Do not run searches or send emails yet.
 ```
 
-[Connection guide](docs/connect.md) · [Codex CLI setup (English)](docs/codex-cli.md) · [Conectar Codex CLI (Português)](docs/pt-br/conectar-graviola-codex-cli.md) · [Gemini CLI setup and people-search guide](docs/gemini-cli.md) · [MCP connection diagnostics](docs/mcp-authentication-diagnostics.md) · [Workflow prompts](docs/workflows.md) · [REST API example](examples/usage.sh) · [People data and outreach tutorial](docs/people-data-for-your-ai.md) · [Python workspace example](examples/workspace_readonly.py)
+[Connection guide](docs/connect.md) · [Codex CLI setup (English)](docs/codex-cli.md) · [Gemini CLI setup and people-search guide](docs/gemini-cli.md) · [MCP connection diagnostics](docs/mcp-authentication-diagnostics.md) · [Workflow prompts](docs/workflows.md) · [REST API example](examples/usage.sh) · [People data and outreach tutorial](docs/people-data-for-your-ai.md) · [Python workspace example](examples/workspace_readonly.py)
 
 ## What you can build
 
@@ -77,9 +77,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 
 - [People search MCP tutorial](https://graviola.dev/blog/people-search-mcp-tutorial)
 - [Connect Graviola MCP to Cline with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cline)
-- [Conectar o MCP do Graviola ao Cline com OAuth (Português)](https://graviola.dev/blog/conectar-graviola-cline-mcp-oauth)
 - [Connect Graviola MCP to OpenAI Codex CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-codex-cli)
-- [Conectar o MCP do Graviola ao OpenAI Codex CLI com OAuth (Português)](https://graviola.dev/blog/conectar-graviola-mcp-codex-cli)
 - [People search REST API workflow](https://graviola.dev/blog/people-search-api-workflow)
 - [Contact enrichment and work email statuses](https://graviola.dev/blog/contact-enrichment-work-email-guide)
 - [Email sequence preparation and reply review](https://graviola.dev/blog/ai-email-sequence-tutorial)
@@ -89,7 +87,6 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 ### MCP prospecting evaluation guides
 
 - [MCP for B2B Prospecting: How to Evaluate People Search Servers](https://docs.graviola.dev/mcp-for-b2b-prospecting/) — compare protocol support, tool schemas, evidence quality, contact availability, authorization and workflow cost with a repeatable sample.
-- [MCP para prospecção B2B: como avaliar servidores de busca de pessoas](https://docs.graviola.dev/pt-br/mcp-prospeccao-b2b-avaliar-servidores/) — checklist reproduzível para comparar protocolo, filtros, evidências, contatos, autorização e custo do fluxo.
 
 ### Specific use cases
 
@@ -103,21 +100,6 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [How to find fraud analytics engineers for a fintech team in Brazil](docs/hire-fraud-analytics-engineers-fintech-brazil.md) — prepare a five-profile shortlist using supported filters, evidence review and job-related criteria.
 - [Find risk and fraud decision makers at Brazilian fintechs](https://docs.graviola.dev/find-risk-fraud-decision-makers-brazilian-fintechs/) — build a small B2B prospect shortlist from named accounts, supported role/company filters and reviewed evidence. ([Markdown source](docs/find-risk-fraud-decision-makers-brazilian-fintechs.md))
 - [How to hire an analytics engineer with dbt and Snowflake in Brazil](https://graviola.dev/blog/hire-analytics-engineer-dbt-snowflake-brazil) — define role outcomes, use supported search filters and verify hands-on experience before building a shortlist.
-
-## Guias em português
-
-- [Como encontrar design partners para SaaS B2B sem anúncios pagos](https://docs.graviola.dev/pt-br/encontrar-design-partners-saas-b2b-sem-anuncios/) — valide uma hipótese, monte uma lista curta de empresas e prepare convites de pesquisa sem prometer clientes. ([fonte Markdown](docs/pt-br/encontrar-design-partners-saas-b2b-sem-anuncios.md))
-- [Encontrar convidados de podcast sobre precificação por uso em SaaS](https://graviola.dev/blog/como-encontrar-convidados-podcast-precificacao-por-uso-saas)
-- [Guia no site: líderes de RevOps para migração HubSpot–Salesforce](https://graviola.dev/blog/como-encontrar-revops-migracao-hubspot-salesforce)
-
-- [Encontrar líderes de RevOps para uma oferta de migração HubSpot–Salesforce](docs/pt-br/encontrar-revops-migracao-hubspot-salesforce.md)
-
-- [Buscar candidatos com sua própria IA via MCP](docs/pt-br/buscar-candidatos-com-ia-mcp.md)
-- [Pesquisar contatos de investidores e convidados de podcasts](docs/pt-br/pesquisar-investidores-e-podcasts.md)
-- [Usar MCP para encontrar profissionais e enriquecer leads B2B com IA](https://graviola.dev/blog/como-usar-mcp-para-enriquecimento-de-leads-b2b)
-- [Como encontrar engenheiros de analytics de fraude para uma fintech no Brasil](docs/pt-br/contratar-engenheiro-analytics-fraude-fintech-brasil.md) — busca limitada, revisão de evidências e shortlist profissional.
-- [Como encontrar decisores de risco e fraude em fintechs brasileiras](https://docs.graviola.dev/pt-br/encontrar-decisores-risco-fraude-fintechs-brasil/) — prospecção B2B com lista de empresas, filtros disponíveis e revisão profissional. ([fonte Markdown](docs/pt-br/encontrar-decisores-risco-fraude-fintechs-brasil.md))
-- [Como contratar analytics engineer com dbt e Snowflake no Brasil](https://graviola.dev/blog/como-contratar-analytics-engineer-dbt-snowflake) — defina entregas do cargo, confirme filtros disponíveis e avalie experiência profissional antes da shortlist.
 
 ## Compare workflows
 
