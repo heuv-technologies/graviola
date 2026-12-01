@@ -79,6 +79,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [People search MCP tutorial](https://graviola.dev/blog/people-search-mcp-tutorial)
 - [Connect Graviola MCP to Cline with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cline)
 - [Connect Graviola MCP to OpenAI Codex CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-codex-cli)
+- [Connect Graviola MCP to Cursor with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cursor)
 - [People search REST API workflow](https://graviola.dev/blog/people-search-api-workflow)
 - [Contact enrichment and work email statuses](https://graviola.dev/blog/contact-enrichment-work-email-guide)
 - [Email sequence preparation and reply review](https://graviola.dev/blog/ai-email-sequence-tutorial)
