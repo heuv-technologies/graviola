@@ -102,6 +102,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Find B2B SaaS onboarding interview participants in customer success](https://graviola.dev/blog/find-customer-interview-participants-b2b-onboarding)
 - [How to find fraud analytics engineers for a fintech team in Brazil](docs/hire-fraud-analytics-engineers-fintech-brazil.md) — prepare a five-profile shortlist using supported filters, evidence review and job-related criteria.
 - [Find risk and fraud decision makers at Brazilian fintechs](https://docs.graviola.dev/find-risk-fraud-decision-makers-brazilian-fintechs/) — build a small B2B prospect shortlist from named accounts, supported role/company filters and reviewed evidence. ([Markdown source](docs/find-risk-fraud-decision-makers-brazilian-fintechs.md))
+- [How to hire an analytics engineer with dbt and Snowflake in Brazil](https://graviola.dev/blog/hire-analytics-engineer-dbt-snowflake-brazil) — define role outcomes, use supported search filters and verify hands-on experience before building a shortlist.
 
 ## Guias em português
 
@@ -116,6 +117,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Usar MCP para encontrar profissionais e enriquecer leads B2B com IA](https://graviola.dev/blog/como-usar-mcp-para-enriquecimento-de-leads-b2b)
 - [Como encontrar engenheiros de analytics de fraude para uma fintech no Brasil](docs/pt-br/contratar-engenheiro-analytics-fraude-fintech-brasil.md) — busca limitada, revisão de evidências e shortlist profissional.
 - [Como encontrar decisores de risco e fraude em fintechs brasileiras](https://docs.graviola.dev/pt-br/encontrar-decisores-risco-fraude-fintechs-brasil/) — prospecção B2B com lista de empresas, filtros disponíveis e revisão profissional. ([fonte Markdown](docs/pt-br/encontrar-decisores-risco-fraude-fintechs-brasil.md))
+- [Como contratar analytics engineer com dbt e Snowflake no Brasil](https://graviola.dev/blog/como-contratar-analytics-engineer-dbt-snowflake) — defina entregas do cargo, confirme filtros disponíveis e avalie experiência profissional antes da shortlist.
 
 ## Compare workflows
 
