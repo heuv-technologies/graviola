@@ -90,6 +90,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 
 ### Specific use cases
 
+- [Find RevOps leaders at recently funded B2B SaaS companies](https://docs.graviola.dev/find-revops-leaders-series-a-saas/) — build a small target list from public funding evidence, verify current roles, and review contacts before outreach.
 - [How to find B2B SaaS design partners without paid ads](https://docs.graviola.dev/find-b2b-saas-design-partners-without-paid-ads/) — validate a narrow problem, build a target-account list and prepare research invitations without claiming guaranteed customers. ([Markdown source](docs/find-b2b-saas-design-partners-without-paid-ads.md))
 - [Find founding engineers with Rust and PostgreSQL experience](https://graviola.dev/blog/find-founding-rust-postgresql-engineers)
 - [Find payroll API partnership leaders for HRIS integrations](https://graviola.dev/blog/find-payroll-api-partnership-leaders)
