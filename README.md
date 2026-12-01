@@ -81,7 +81,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Connect Graviola MCP to OpenAI Codex CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-codex-cli)
 - [Connect Graviola MCP to Cursor with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cursor)
 - [People search REST API workflow](https://graviola.dev/blog/people-search-api-workflow)
-- [Contact enrichment and work email statuses](https://graviola.dev/blog/contact-enrichment-work-email-guide)
+- [B2B contact enrichment: verify freshness before CRM sync](https://graviola.dev/blog/contact-enrichment-work-email-guide) — check current-company evidence, preserve field-level source dates and review CRM conflicts before syncing.
 - [Email sequence preparation and reply review](https://graviola.dev/blog/ai-email-sequence-tutorial)
 - [AI recruiting sourcing walkthrough](https://graviola.dev/blog/ai-recruiting-sourcing-shortlist)
 - [Evaluate contact data providers with a consistent sample](https://graviola.dev/blog/compare-b2b-contact-data-providers)
@@ -125,7 +125,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola vs Snov.io](https://graviola.dev/compare/snov-io) — compare lead finding, enrichment, verification and multichannel outreach workflows.
 - [Graviola vs lemlist](https://graviola.dev/compare/lemlist) — compare coordinated multichannel engagement with assistant-operated people research and authorized email workflows.
 - [Graviola vs Instantly](https://graviola.dev/compare/instantly) — compare outbound email campaign operations and lead intelligence with MCP-based people search and email workflows.
-- [Graviola vs Apollo](https://graviola.dev/blog/graviola-vs-apollo) — compare MCP and AI-assistant workflows, people search, contact enrichment, recruiting and sales outreach using official product sources.
+- [Graviola vs Apollo: MCP, people search and data freshness](https://graviola.dev/blog/graviola-vs-apollo) — compare current-employment evidence and CRM review alongside MCP, people search, contact data, recruiting, sales outreach and plan limits using official sources.
 
 ### Recruiting and developer API comparisons
 
