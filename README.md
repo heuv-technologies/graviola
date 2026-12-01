@@ -147,6 +147,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola on AISO Tools](https://aisotools.com/tool/graviola)
 - [Graviola on MCP Lantern](https://mcplantern.com/server/sub_193ffbe8ae96)
 - [Graviola on The MCP Index](https://mcp.kymatalabs.com/s/io-github-heuv-technologies-graviola) — directory profile, current version and index-specific position.
+- [Graviola on MCP Field — Heuv Technologies](https://mcpfield.com/en/servers/heuv-technologies-graviola)
 - [Graviola on Glama — Heuv Technologies](https://glama.ai/mcp/connectors/io.github.heuv-technologies/graviola)
 - [Graviola on Product Hunt](https://www.producthunt.com/products/graviola)
 - [Graviola on Gate of AI](https://gateofai.com/community-tools/graviola/)
