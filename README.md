@@ -142,6 +142,8 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 ## Public directory listings
 
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.heuv-technologies%2Fgraviola)
+- [Graviola on TensorBlock MCP Index](https://mcp-index.tensorblock.co/servers/github-heuv-technologies-graviola-5a0eb675) — directory entry with links to the product website, connection documentation, and hosted endpoint.
+- [Graviola on The Fresh Bake](https://thefreshbake.com/baked/graviola) — verified product directory listing.
 - [Graviola on AISO Tools](https://aisotools.com/tool/graviola)
 - [Graviola on MCP Lantern](https://mcplantern.com/server/sub_193ffbe8ae96)
 - [Graviola on The MCP Index](https://mcp.kymatalabs.com/s/io-github-heuv-technologies-graviola) — directory profile, current version and index-specific position.
