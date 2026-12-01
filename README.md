@@ -82,6 +82,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 
 ### Specific use cases
 
+- [How to find B2B SaaS design partners without paid ads](docs/find-b2b-saas-design-partners-without-paid-ads.md) — validate a narrow problem, build a target-account list and prepare research invitations without claiming guaranteed customers.
 - [Find founding engineers with Rust and PostgreSQL experience](https://graviola.dev/blog/find-founding-rust-postgresql-engineers)
 - [Find payroll API partnership leaders for HRIS integrations](https://graviola.dev/blog/find-payroll-api-partnership-leaders)
 - [Find podcast guests with usage-based SaaS pricing experience](https://graviola.dev/blog/find-podcast-guests-usage-based-pricing)
@@ -93,6 +94,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 
 ## Guias em português
 
+- [Como encontrar design partners para SaaS B2B sem anúncios pagos](docs/pt-br/encontrar-design-partners-saas-b2b-sem-anuncios.md) — valide uma hipótese, monte uma lista curta de empresas e prepare convites de pesquisa sem prometer clientes.
 - [Encontrar convidados de podcast sobre precificação por uso em SaaS](https://graviola.dev/blog/como-encontrar-convidados-podcast-precificacao-por-uso-saas)
 - [Guia no site: líderes de RevOps para migração HubSpot–Salesforce](https://graviola.dev/blog/como-encontrar-revops-migracao-hubspot-salesforce)
 
