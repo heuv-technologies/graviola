@@ -84,6 +84,11 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [AI recruiting sourcing walkthrough](https://graviola.dev/blog/ai-recruiting-sourcing-shortlist)
 - [Evaluate contact data providers with a consistent sample](https://graviola.dev/blog/compare-b2b-contact-data-providers)
 
+### MCP prospecting evaluation guides
+
+- [MCP for B2B Prospecting: How to Evaluate People Search Servers](https://docs.graviola.dev/mcp-for-b2b-prospecting/) — compare protocol support, tool schemas, evidence quality, contact availability, authorization and workflow cost with a repeatable sample.
+- [MCP para prospecção B2B: como avaliar servidores de busca de pessoas](https://docs.graviola.dev/pt-br/mcp-prospeccao-b2b-avaliar-servidores/) — checklist reproduzível para comparar protocolo, filtros, evidências, contatos, autorização e custo do fluxo.
+
 ### Specific use cases
 
 - [How to find B2B SaaS design partners without paid ads](https://docs.graviola.dev/find-b2b-saas-design-partners-without-paid-ads/) — validate a narrow problem, build a target-account list and prepare research invitations without claiming guaranteed customers. ([Markdown source](docs/find-b2b-saas-design-partners-without-paid-ads.md))
