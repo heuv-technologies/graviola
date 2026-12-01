@@ -88,6 +88,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 
 ### MCP prospecting evaluation guides
 
+- [MCP vs REST API for Recruiting Workflows](https://docs.graviola.dev/mcp-vs-rest-api-recruiting-workflows/) — compare client support, authentication, control and engineering responsibilities before choosing an integration.
 - [MCP for B2B Prospecting: How to Evaluate People Search Servers](https://docs.graviola.dev/mcp-for-b2b-prospecting/) — compare protocol support, tool schemas, evidence quality, contact availability, authorization and workflow cost with a repeatable sample.
 - [How to Compare Recruiting MCP Servers for Candidate Search, ATS and Outreach](https://graviola.dev/blog/recruiting-mcp-servers-comparison) — use a small pilot to compare candidate search, evidence review, ATS workflows, authentication and plan limits before connecting candidate data.
 - [MCP candidate sourcing for staffing agencies: keep your ATS in control](https://docs.graviola.dev/mcp-candidate-sourcing-staffing-agencies-ats-workflow/) — use bounded search, review profile evidence, check duplicates in the ATS and hand off only approved fields.
