@@ -88,6 +88,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 ### MCP prospecting evaluation guides
 
 - [MCP for B2B Prospecting: How to Evaluate People Search Servers](https://docs.graviola.dev/mcp-for-b2b-prospecting/) — compare protocol support, tool schemas, evidence quality, contact availability, authorization and workflow cost with a repeatable sample.
+- [How to Compare Recruiting MCP Servers for Candidate Search, ATS and Outreach](https://graviola.dev/blog/recruiting-mcp-servers-comparison) — use a small pilot to compare candidate search, evidence review, ATS workflows, authentication and plan limits before connecting candidate data.
 
 ### Specific use cases
 
