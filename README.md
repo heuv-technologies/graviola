@@ -74,6 +74,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [How to Find Investors for Your Startup with AI](https://graviola.dev/blog/find-vc-investor-contacts-with-ai): Shortlist funds by market, stage and geography, review professional evidence and prepare authorized outreach. Graviola does not guarantee investor interest or funding.
 - [Find podcast guests and prepare outreach](https://graviola.dev/blog/podcast-guest-outreach-with-ai)
 - [Find early customers with AI-assisted prospecting](https://graviola.dev/blog/first-customers-outbound-with-ai)
+- [Anonymized customer outcomes: VC funding, podcast interviews and first GTM customers](https://graviola.dev/blog/customer-outcomes-vc-funding-podcast-interviews-first-gtm-customers) — unaudited customer reports with names, dates and metrics withheld; no causal claim.
 
 - [People search MCP tutorial](https://graviola.dev/blog/people-search-mcp-tutorial)
 - [Connect Graviola MCP to Cline with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cline)
