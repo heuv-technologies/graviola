@@ -45,6 +45,8 @@ Use Claude, Claude Code, Codex, Cursor or another compatible MCP client. Connect
 | MCP, Streamable HTTP | `https://mcp.graviola.dev/api/mcp` |
 | REST API | `https://api.graviola.dev/api/v1` |
 | Product facts for agents | [llms.txt](https://graviola.dev/llms.txt) |
+| MCP connection and authentication guide | [OAuth and private API key setup](https://docs.graviola.dev/connect-your-ai/) |
+| Structured documentation facts | [graviola-docs.json](https://docs.graviola.dev/.well-known/graviola-docs.json) |
 | Structured product manifest | [graviola.json](https://graviola.dev/.well-known/graviola.json) |
 
 Protected operations require authentication. Available fields, credits, permissions, mailbox limits and applicable approvals govern execution. Contact details and hiring or sales outcomes are not guaranteed.
