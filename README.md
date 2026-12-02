@@ -93,6 +93,10 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [How to Compare Recruiting MCP Servers for Candidate Search, ATS and Outreach](https://graviola.dev/blog/recruiting-mcp-servers-comparison) — use a small pilot to compare candidate search, evidence review, ATS workflows, authentication and plan limits before connecting candidate data.
 - [MCP candidate sourcing for staffing agencies: keep your ATS in control](https://docs.graviola.dev/mcp-candidate-sourcing-staffing-agencies-ats-workflow/) — use bounded search, review profile evidence, check duplicates in the ATS and hand off only approved fields.
 
+### AI candidate-sourcing tool evaluation
+
+- [How to Evaluate an AI Candidate Sourcing Tool on One Real Role](https://graviola.dev/blog/evaluate-ai-candidate-sourcing-tool-on-one-role) — compare tools on the same bounded role pilot using reviewed evidence, duplicates, freshness, reviewer time and cost; not a benchmark or hiring recommendation.
+
 ### Specific use cases
 
 - [MCP Candidate Sourcing for Backend Engineers](https://docs.graviola.dev/mcp-candidate-sourcing-senior-backend-engineer/) — scope a small pilot for one role, review profile evidence against job criteria, and check ATS duplicates before handoff.
