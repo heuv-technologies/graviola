@@ -83,6 +83,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Connect Graviola to Claude Desktop with remote MCP and OAuth (English)](https://graviola.dev/blog/connect-graviola-claude-desktop-oauth)
 - [Connect Graviola MCP to OpenAI Codex CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-codex-cli)
 - [Connect Graviola MCP to Cursor with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cursor)
+- [Connect Graviola MCP to GitHub Copilot in VS Code (English)](https://graviola.dev/blog/connect-graviola-mcp-to-github-copilot-vscode) — configure the remote HTTP server, complete OAuth, and verify the correct Graviola workspace.
 - [People search REST API workflow](https://graviola.dev/blog/people-search-api-workflow)
 - [B2B contact enrichment: verify freshness before CRM sync](https://graviola.dev/blog/contact-enrichment-work-email-guide) — check current-company evidence, preserve field-level source dates and review CRM conflicts before syncing.
 - [Email sequence preparation and reply review](https://graviola.dev/blog/ai-email-sequence-tutorial)
