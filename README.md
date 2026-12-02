@@ -142,6 +142,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola vs Juicebox](https://graviola.dev/blog/graviola-vs-juicebox) — compare recruiting and sales workflows, MCP access, contact credits, CRM integrations and plan costs.
 - [Graviola vs SeekOut](https://graviola.dev/compare/seekout) — compare candidate sourcing and ATS-connected recruiting workflows with assistant-operated search and shortlists.
 - [Graviola vs hireEZ](https://graviola.dev/compare/hireez) — evaluate talent sourcing, CRM, screening and hiring workflows against a focused recruiting search workflow.
+- [Graviola vs Vamo: Recruiting MCP and GitHub Search](https://graviola.dev/compare/vamo) — compare role-based professional search with GitHub contribution-based engineer discovery; Graviola does not rank candidates by code contributions.
 - [Graviola vs People Data Labs](https://graviola.dev/compare/people-data-labs) — compare person-data APIs and licensed feeds with an assistant-operated search and outreach workflow.
 
 ### Buying signals and prospecting comparisons
