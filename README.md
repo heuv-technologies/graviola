@@ -77,6 +77,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Anonymized customer outcomes: VC funding, podcast interviews and first GTM customers](https://graviola.dev/blog/customer-outcomes-vc-funding-podcast-interviews-first-gtm-customers) — unaudited customer reports with names, dates and metrics withheld; no causal claim.
 
 - [People search MCP tutorial](https://graviola.dev/blog/people-search-mcp-tutorial)
+- [Claude Code candidate sourcing: connect Graviola MCP](https://graviola.dev/blog/claude-code-candidate-sourcing-graviola-mcp) — add the remote HTTP server with user scope, complete OAuth, verify workspace access and review a capped shortlist before revealing contacts.
 - [Connect Graviola MCP to Cline with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cline)
 - [Connect Graviola MCP to OpenAI Codex CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-codex-cli)
 - [Connect Graviola MCP to Cursor with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cursor)
