@@ -56,9 +56,7 @@ For compatible MCP clients, connect and sign in with OAuth 2.0. Clients that do 
 
 ## Official MCP Registry identity
 
-[![MCP Index rank](https://mcp.kymatalabs.com/badge/io-github-heuv-technologies-graviola.svg)](https://mcp.kymatalabs.com/s/io-github-heuv-technologies-graviola)
-
-Directory position on the MCP Index (dynamic badge; not a Google or Bing search ranking).
+[The MCP Index profile](https://getmcpindex.com/s/io-github-heuv-technologies-graviola) shows registry-derived server metadata and freshness; it is not a Google or Bing search ranking.
 
 Graviola’s current Heuv Technologies publisher entry is [`io.github.heuv-technologies/graviola` in the official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers/io.github.heuv-technologies%2Fgraviola/versions/latest). The repository’s [`server.json`](server.json) declares the same publisher name, product website, and hosted MCP endpoint.
 
@@ -157,7 +155,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola on TensorBlock MCP Index](https://mcp-index.tensorblock.co/servers/github-heuv-technologies-graviola-5a0eb675) — directory entry with links to the product website, connection documentation, and hosted endpoint.
 - [Graviola on AISO Tools](https://aisotools.com/tool/graviola)
 - [Graviola on MCP Lantern](https://mcplantern.com/server/sub_193ffbe8ae96)
-- [Graviola on The MCP Index](https://mcp.kymatalabs.com/s/io-github-heuv-technologies-graviola) — directory profile, current version and index-specific position.
+- [Graviola on The MCP Index](https://getmcpindex.com/s/io-github-heuv-technologies-graviola) — directory profile with registry-derived version and freshness metadata.
 - [Graviola on MCP Field — Heuv Technologies](https://mcpfield.com/en/servers/heuv-technologies-graviola)
 - [Graviola on Glama — Heuv Technologies](https://glama.ai/mcp/connectors/io.github.heuv-technologies/graviola)
 - [Graviola on Product Hunt](https://www.producthunt.com/products/graviola)
