@@ -181,6 +181,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola on MCP Lantern](https://mcplantern.com/server/sub_193ffbe8ae96)
 - [Graviola on The MCP Index](https://getmcpindex.com/s/io-github-heuv-technologies-graviola) — directory profile with registry-derived version and freshness metadata.
 - [Graviola on VerifyMCP](https://verifymcp.io/servers/heuv-technologies-graviola/api-mcp) — third-party automated endpoint checks and MCP handshake; some tool-level categories remain unverified.
+- [Graviola on mcpHQ](https://mcphq.org/servers/graviola/) — public directory profile for the hosted recruiting and B2B prospecting MCP.
 - [Graviola on MCP Field — Heuv Technologies](https://mcpfield.com/en/servers/heuv-technologies-graviola)
 - [Graviola on Glama — Heuv Technologies](https://glama.ai/mcp/connectors/io.github.heuv-technologies/graviola)
 - [Graviola on LobeHub](https://lobehub.com/mcp/heuv-technologies-graviola)
