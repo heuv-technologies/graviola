@@ -62,7 +62,7 @@ Directory position on the MCP Index (dynamic badge; not a Google or Bing search 
 
 Graviola’s current Heuv Technologies publisher entry is [`io.github.heuv-technologies/graviola` in the official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers/io.github.heuv-technologies%2Fgraviola/versions/latest). The repository’s [`server.json`](server.json) declares the same publisher name, product website, and hosted MCP endpoint.
 
-Some directories may still show the separate legacy identity `io.github.tonipcv/graviola`; that record belongs to the personal GitHub namespace and can contain older metadata. Use the Heuv Technologies entry above for current corporate publisher information. The hosted MCP endpoint requires OAuth 2.0 or a workspace-issued API key for protected operations; the endpoint does not offer anonymous access.
+Some directories may still show the legacy identifier `io.github.tonipcv/graviola`. It refers to the same Graviola product, website, and hosted MCP endpoint; its GitHub repository URL redirects to this Heuv Technologies repository. The current publisher identity is `io.github.heuv-technologies/graviola`. Retain the legacy identifier where older clients or catalogs still use it. The hosted MCP endpoint requires OAuth 2.0 or a workspace-issued API key for protected operations; the endpoint does not offer anonymous access.
 
 
 ## Workflow guides
