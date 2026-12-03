@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.heuv-technologies/graviola",
   "title": "Graviola",
-  "description": "OAuth/API-key MCP for AI recruiting & sales: people search, contact data, authorized outreach.",
-  "version": "1.9.85",
+  "description": "Hosted MCP for AI recruiting and B2B prospecting: search professional profiles, review available contact data, build shortlists, and prepare authorized email outreach. OAuth or a workspace-issued API key; permissions and plan limits apply.",
+  "version": "1.9.86",
   "websiteUrl": "https://graviola.dev",
   "icons": [
     {
