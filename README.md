@@ -82,6 +82,8 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Connect Graviola MCP to OpenAI Codex CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-codex-cli)
 - [Connect Graviola MCP to Cursor with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cursor)
 - [Connect Graviola MCP to GitHub Copilot in VS Code (English)](https://graviola.dev/blog/connect-graviola-mcp-to-github-copilot-vscode) — configure the remote HTTP server, complete OAuth, and verify the correct Graviola workspace.
+- [Connect Graviola MCP to Devin CLI (English)](https://graviola.dev/blog/connect-graviola-mcp-to-devin-cli) — configure remote MCP and OAuth, including notes for Windsurf Cascade users.
+- [Connect Graviola MCP to Gemini CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-gemini-cli) — add the Streamable HTTP server, complete OAuth discovery, and verify workspace access.
 - [People search REST API workflow](https://graviola.dev/blog/people-search-api-workflow)
 - [B2B contact enrichment: verify freshness before CRM sync](https://graviola.dev/blog/contact-enrichment-work-email-guide) — check current-company evidence, preserve field-level source dates and review CRM conflicts before syncing.
 - [Email sequence preparation and reply review](https://graviola.dev/blog/ai-email-sequence-tutorial)
@@ -114,6 +116,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Find risk and fraud decision makers at Brazilian fintechs](https://docs.graviola.dev/find-risk-fraud-decision-makers-brazilian-fintechs/) — build a small B2B prospect shortlist from named accounts, supported role/company filters and reviewed evidence. ([Markdown source](docs/find-risk-fraud-decision-makers-brazilian-fintechs.md))
 - [How to hire an analytics engineer with dbt and Snowflake in Brazil](https://graviola.dev/blog/hire-analytics-engineer-dbt-snowflake-brazil) — define role outcomes, use supported search filters and verify hands-on experience before building a shortlist.
 - [External Candidate Sourcing for Staffing Agencies](https://graviola.dev/blog/staffing-agency-external-candidate-sourcing-ats-handoff) — review external profile evidence, check ATS ownership and prepare a recruiter-approved handoff.
+- [How to Find Your First Sales Hire at a B2B SaaS Startup](https://graviola.dev/blog/find-first-sales-hire-b2b-saas-startup) — define role evidence, run a bounded search, review unknowns, and decide who merits outreach.
 
 ### Additional English tutorials
 
@@ -159,6 +162,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola vs Workable MCP for Candidate Sourcing](https://graviola.dev/blog/graviola-vs-workable-mcp) — compare people search and sourcing workflows with Workable Agent and Workable MCP in a controlled recruiting pilot.
 - [Graviola vs Vamo: Recruiting MCP and GitHub Search](https://graviola.dev/compare/vamo) — compare role-based professional search with GitHub contribution-based engineer discovery; Graviola does not rank candidates by code contributions.
 - [Graviola vs People Data Labs](https://graviola.dev/compare/people-data-labs) — compare person-data APIs and licensed feeds with an assistant-operated search and outreach workflow.
+- [Graviola vs. Crustdata: MCP for Recruiting and Prospecting](https://graviola.dev/blog/graviola-vs-crustdata-mcp-recruiting-prospecting) — compare documented MCP workflows, contact data, access, credits, and a fair pilot.
 
 ### Buying signals and prospecting comparisons
 
