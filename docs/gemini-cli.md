@@ -18,7 +18,7 @@ Review [gemini-extension.json](../gemini-extension.json), then run:
 gemini extensions install https://github.com/heuv-technologies/graviola
 ```
 
-Review the CLI's installation prompt. The manifest points directly to `https://mcp.graviola.dev/api/mcp` using Streamable HTTP. It contains no API key or local executable. `trust` is `false`; installing this extension does not automatically approve tool calls.
+Review the CLI's installation and tool approval controls. The manifest points directly to `https://mcp.graviola.dev/api/mcp` using Streamable HTTP. It contains no API key or local executable. The Gemini CLI extension format does not support the MCP `trust` setting, so the manifest leaves that setting out; manage trust and tool approvals through Gemini CLI's supported controls.
 
 If you already configured a server named `graviola` in Gemini CLI settings, review that configuration first: a settings entry with the same name takes precedence over an extension entry.
 
