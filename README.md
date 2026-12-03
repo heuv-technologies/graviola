@@ -114,6 +114,20 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Find risk and fraud decision makers at Brazilian fintechs](https://docs.graviola.dev/find-risk-fraud-decision-makers-brazilian-fintechs/) — build a small B2B prospect shortlist from named accounts, supported role/company filters and reviewed evidence. ([Markdown source](docs/find-risk-fraud-decision-makers-brazilian-fintechs.md))
 - [How to hire an analytics engineer with dbt and Snowflake in Brazil](https://graviola.dev/blog/hire-analytics-engineer-dbt-snowflake-brazil) — define role outcomes, use supported search filters and verify hands-on experience before building a shortlist.
 
+### Additional English tutorials
+
+- [AI Candidate Sourcing Search Refinement: Diagnose No-Change Results](https://graviola.dev/blog/ai-sourcing-search-refinement-no-new-results)
+- [Candidate Sourcing Tool Evaluation Scorecard Template](https://graviola.dev/blog/candidate-sourcing-tool-evaluation-scorecard-template)
+- [MCP vs REST API for recruiting: how to choose for people search](https://graviola.dev/blog/mcp-vs-rest-api-recruiting-people-search)
+- [Find B2B SaaS design partners: qualify RevOps buyers and users](https://graviola.dev/blog/find-b2b-saas-design-partners-revops)
+- [LinkedIn Recruiter Lite vs Recruiter vs Graviola: a sourcing evaluation for Brazil](https://graviola.dev/blog/linkedin-recruiter-lite-vs-recruiter-graviola-brazil)
+- [Cognism vs RocketReach for B2B Contact Data: MCP, API Search and Credits](https://graviola.dev/blog/cognism-vs-rocketreach-b2b-contact-data)
+- [Hunter vs ZoomInfo for B2B Prospecting: MCP Data, Credits and Workflows](https://graviola.dev/blog/hunter-vs-zoominfo-mcp-b2b-prospecting)
+- [Lusha vs LinkedIn Sales Navigator for B2B Prospecting](https://graviola.dev/blog/lusha-vs-linkedin-sales-navigator-b2b-prospecting)
+- [SeekOut vs hireEZ for AI Recruiting: Sourcing and Pipeline Workflows](https://graviola.dev/blog/seekout-vs-hireez-ai-recruiting-mcp)
+- [Snov.io vs Instantly for AI Outbound: Prospecting or Campaign Operations?](https://graviola.dev/blog/snov-io-vs-instantly-ai-outbound-mcp)
+
+
 ## Compare workflows
 
 [Graviola comparisons](https://graviola.dev/compare) cover professional search, contact data, recruiting and email outreach products. Each new comparison links official product information and proposes a practical evaluation. Recommendations are editorial assessments, not measured vendor rankings.
@@ -147,6 +161,14 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 ### Buying signals and prospecting comparisons
 
 - [Graviola vs Revexa](https://graviola.dev/compare/revexa) — compare company-level hiring and funding signals with person-level search and authorized downstream workflows.
+
+### Additional comparison pages
+
+- [Graviola vs Apollo](https://graviola.dev/compare/apollo)
+- [Graviola vs ContactOut](https://graviola.dev/compare/contactout)
+- [Graviola vs Juicebox](https://graviola.dev/compare/juicebox)
+- [Graviola vs LinkedIn Recruiter](https://graviola.dev/compare/linkedin-recruiter)
+
 
 ## Public directory listings
 
