@@ -113,6 +113,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [How to find fraud analytics engineers for a fintech team in Brazil](docs/hire-fraud-analytics-engineers-fintech-brazil.md) — prepare a five-profile shortlist using supported filters, evidence review and job-related criteria.
 - [Find risk and fraud decision makers at Brazilian fintechs](https://docs.graviola.dev/find-risk-fraud-decision-makers-brazilian-fintechs/) — build a small B2B prospect shortlist from named accounts, supported role/company filters and reviewed evidence. ([Markdown source](docs/find-risk-fraud-decision-makers-brazilian-fintechs.md))
 - [How to hire an analytics engineer with dbt and Snowflake in Brazil](https://graviola.dev/blog/hire-analytics-engineer-dbt-snowflake-brazil) — define role outcomes, use supported search filters and verify hands-on experience before building a shortlist.
+- [External Candidate Sourcing for Staffing Agencies](https://graviola.dev/blog/staffing-agency-external-candidate-sourcing-ats-handoff) — review external profile evidence, check ATS ownership and prepare a recruiter-approved handoff.
 
 ### Additional English tutorials
 
