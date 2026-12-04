@@ -105,6 +105,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 ### Specific use cases
 
 - [MCP Candidate Sourcing for Backend Engineers](https://docs.graviola.dev/mcp-candidate-sourcing-senior-backend-engineer/) — scope a small pilot for one role, review profile evidence against job criteria, and check ATS duplicates before handoff.
+- [How to Source ML Engineers with GitHub MCP and Graviola](https://graviola.dev/blog/source-open-source-ml-engineers-github-mcp) — configure two independent MCP servers in Codex, review open-source contribution evidence, and separately verify professional-profile evidence; this is not a native integration or automatic identity match.
 - [Find RevOps leaders at recently funded B2B SaaS companies](https://docs.graviola.dev/find-revops-leaders-series-a-saas/) — build a small target list from public funding evidence, verify current roles, and review contacts before outreach.
 - [How to find B2B SaaS design partners without paid ads](https://docs.graviola.dev/find-b2b-saas-design-partners-without-paid-ads/) — validate a narrow problem, build a target-account list and prepare research invitations without claiming guaranteed customers. ([Markdown source](docs/find-b2b-saas-design-partners-without-paid-ads.md))
 - [Find founding engineers with Rust and PostgreSQL experience](https://graviola.dev/blog/find-founding-rust-postgresql-engineers)
