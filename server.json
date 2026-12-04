@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.heuv-technologies/graviola",
   "title": "Graviola",
-  "description": "Recruiting and B2B sales MCP for people search, contact data, shortlists, and authorized outreach.",
-  "version": "1.9.87",
+  "description": "People search MCP for recruiting and B2B sales; OAuth or API-key access, contact data and outreach.",
+  "version": "1.9.88",
   "websiteUrl": "https://graviola.dev",
   "icons": [
     {
