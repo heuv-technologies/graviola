@@ -89,6 +89,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [B2B contact enrichment: verify freshness before CRM sync](https://graviola.dev/blog/contact-enrichment-work-email-guide) — check current-company evidence, preserve field-level source dates and review CRM conflicts before syncing.
 - [Email sequence preparation and reply review](https://graviola.dev/blog/ai-email-sequence-tutorial)
 - [AI recruiting sourcing walkthrough](https://graviola.dev/blog/ai-recruiting-sourcing-shortlist)
+- [How to Source a Developer Advocate for an API-First SaaS Company](https://graviola.dev/blog/source-developer-advocate-api-first-saas) — define DevRel responsibilities, review public teaching evidence and build a human-checked shortlist.
 - [Evaluate contact data providers with a consistent sample](https://graviola.dev/blog/compare-b2b-contact-data-providers)
 
 ### MCP prospecting evaluation guides
