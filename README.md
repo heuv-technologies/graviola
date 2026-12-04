@@ -101,6 +101,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 ### AI candidate-sourcing tool evaluation
 
 - [How to Evaluate an AI Candidate Sourcing Tool on One Real Role](https://graviola.dev/blog/evaluate-ai-candidate-sourcing-tool-on-one-role) — compare tools on the same bounded role pilot using reviewed evidence, duplicates, freshness, reviewer time and cost; not a benchmark or hiring recommendation.
+- [Greenhouse MCP prompts for recruiters](https://graviola.dev/blog/greenhouse-mcp-candidate-sourcing) — use read-only prompts for pipeline reviews and missing scorecards, and distinguish ATS records from external candidate sourcing.
 
 ### Specific use cases
 
