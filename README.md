@@ -115,6 +115,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Find podcast guests with usage-based SaaS pricing experience](https://graviola.dev/blog/find-podcast-guests-usage-based-pricing)
 - [Research RevOps contacts for a HubSpot-to-Salesforce migration offer](https://graviola.dev/blog/find-revops-leaders-hubspot-salesforce-migration)
 - [Find DevRel speakers for a RAG evaluation workshop](https://graviola.dev/blog/find-developer-relations-speakers-rag-evaluation)
+- [Source a Developer Advocate for MCP and AI Agents](https://graviola.dev/blog/source-developer-advocate-mcp-ai-agents) — define hands-on MCP and AI-agent experience, inspect public technical evidence, and build a recruiter-reviewed shortlist.
 - [Find B2B SaaS onboarding interview participants in customer success](https://graviola.dev/blog/find-customer-interview-participants-b2b-onboarding)
 - [How to find fraud analytics engineers for a fintech team in Brazil](docs/hire-fraud-analytics-engineers-fintech-brazil.md) — prepare a five-profile shortlist using supported filters, evidence review and job-related criteria.
 - [Find risk and fraud decision makers at Brazilian fintechs](https://docs.graviola.dev/find-risk-fraud-decision-makers-brazilian-fintechs/) — build a small B2B prospect shortlist from named accounts, supported role/company filters and reviewed evidence. ([Markdown source](docs/find-risk-fraud-decision-makers-brazilian-fintechs.md))
