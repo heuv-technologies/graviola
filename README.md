@@ -77,6 +77,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [People search MCP tutorial](https://graviola.dev/blog/people-search-mcp-tutorial)
 - [Connect Graviola MCP to ChatGPT with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-chatgpt) — set up the remote server on ChatGPT web, check plan and workspace permissions, verify access safely, and troubleshoot the connection.
 - [Claude Code candidate sourcing: connect Graviola MCP](https://graviola.dev/blog/claude-code-candidate-sourcing-graviola-mcp) — add the remote HTTP server with user scope, complete OAuth, verify workspace access and review a capped shortlist before revealing contacts.
+- [Connect Graviola to Claude Code with MCP and OAuth](https://docs.graviola.dev/connect-graviola-claude-code-mcp-oauth/) — add the remote HTTP server, complete OAuth and verify workspace access without running a search or sending email.
 - [Connect Graviola MCP to Cline with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-cline)
 - [Connect Graviola to Claude Desktop with remote MCP and OAuth (English)](https://graviola.dev/blog/connect-graviola-claude-desktop-oauth)
 - [Connect Graviola MCP to OpenAI Codex CLI with OAuth (English)](https://graviola.dev/blog/connect-graviola-mcp-to-codex-cli)
