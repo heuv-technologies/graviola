@@ -188,6 +188,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola on mcpHQ](https://mcphq.org/servers/graviola/) — public directory profile for the hosted recruiting and B2B prospecting MCP.
 - [Graviola on MCP Field — Heuv Technologies](https://mcpfield.com/en/servers/heuv-technologies-graviola)
 - [Graviola on MCP Harbor](https://ai.mcpharbor.dev/servers/io.github.heuv-technologies/graviola) — public profile synced from the official MCP Registry.
+- [Graviola on AllMCPs](https://allmcps.com/mcp/graviola) · [![AllMCPs directory badge](https://allmcps.com/api/badge/graviola?style=shield)](https://allmcps.com/mcp/graviola) — public listing for the hosted MCP.
 - [Graviola on Glama — Heuv Technologies](https://glama.ai/mcp/connectors/io.github.heuv-technologies/graviola)
 - [Graviola on LobeHub](https://lobehub.com/mcp/heuv-technologies-graviola)
 - [Graviola on Product Hunt](https://www.producthunt.com/products/graviola)
