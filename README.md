@@ -192,6 +192,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola on mcpHQ](https://mcphq.org/servers/graviola/) — public directory profile for the hosted recruiting and B2B prospecting MCP.
 - [Graviola on MCP Field — Heuv Technologies](https://mcpfield.com/en/servers/heuv-technologies-graviola)
 - [Graviola on AgentAtlas](https://agentatlas.dev/servers/io-github-heuv-technologies-graviola/) — public corporate listing synced from the official MCP Registry, with setup details for Claude Code, Cursor, VS Code, Codex and other MCP clients.
+- [Graviola on Agents Index](https://agentsindex.org/agents/io-github-heuv-technologies-graviola/) — public MCP profile with client setup instructions, OAuth status, and structured product details.
 - [Graviola on AIAnytime](https://mcp.aianytime.net/s/graviola/) — public hosted-server page with setup and current authentication status.
 - [AIAnytime source record](https://github.com/AIAnytime/Awesome-MCP-Servers/blob/main/servers/graviola.json) — merged directory manifest for the Heuv Technologies registry identity.
 - [Graviola on MCP Harbor](https://ai.mcpharbor.dev/servers/io.github.heuv-technologies/graviola) — public profile synced from the official MCP Registry.
