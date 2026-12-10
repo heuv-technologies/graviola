@@ -152,6 +152,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola vs Lusha](https://graviola.dev/compare/lusha) — compare B2B contact intelligence and account prioritization with professional search and authorized email workflows.
 - [Graviola vs RocketReach](https://graviola.dev/compare/rocketreach) — evaluate people and company lookup APIs against an MCP/API workflow with projects and email operations.
 - [Graviola vs LinkedIn Sales Navigator](https://graviola.dev/compare/linkedin-sales-navigator) — compare LinkedIn-native lead discovery and relationship research with professional search and available contact details.
+- [Graviola vs Salesgear: MCP Prospecting and Pricing Compared](https://graviola.dev/blog/graviola-vs-salesgear-mcp-prospecting) — compare prospecting workflows, documented MCP access, official price information and billing units; product scopes differ.
 
 ### Email outreach comparisons
 
