@@ -25,6 +25,10 @@ https://mcp.graviola.dev/api/mcp
 
 Use the client's OAuth sign-in flow when supported. Client capabilities and subscription requirements vary. See the [Graviola connection screen](https://data.graviola.dev/#developer) for client-specific setup prompts.
 
+## Guided recruiting lesson
+
+For a hands-on example, follow [the Graviola MCP data analyst shortlist lesson](https://ynteractive.com/content/graviola-mcp-shortlist-tutorial). It walks through defining job-related criteria, searching by role, skills and location, reviewing evidence, and saving profiles for human review without exposing contact details or sending outreach.
+
 ## REST API
 
 Create a workspace API key in the Graviola app. Keep it in your local environment or secret manager. Send it as a Bearer token.
