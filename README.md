@@ -193,11 +193,13 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola on The MCP Index](https://getmcpindex.com/s/io-github-heuv-technologies-graviola) — directory profile with registry-derived version and freshness metadata.
 - [Graviola on VerifyMCP](https://verifymcp.io/servers/heuv-technologies-graviola/api-mcp) — third-party automated endpoint checks and MCP handshake; some tool-level categories remain unverified.
 - [Graviola on mcpHQ](https://mcphq.org/servers/graviola/) — public directory profile for the hosted recruiting and B2B prospecting MCP.
+- [Graviola on MeshKore](https://meshkore.com/agent/graviola) — public profile with current workspace pricing and a product link.
 - [Graviola on Awesome MCP Servers](https://mcpservers.org/servers/graviola-dev) — English server profile with the hosted endpoint and a link to graviola.dev.
 - [Graviola on MCP Field — Heuv Technologies](https://mcpfield.com/en/servers/heuv-technologies-graviola)
 - [Graviola on AgentAtlas](https://agentatlas.dev/servers/io-github-heuv-technologies-graviola/) — public corporate listing synced from the official MCP Registry, with setup details for Claude Code, Cursor, VS Code, Codex and other MCP clients.
 - [Graviola on Agents Index](https://agentsindex.org/agents/io-github-heuv-technologies-graviola/) — public MCP profile with client setup instructions, OAuth status, and structured product details.
 - [Graviola on AIAnytime](https://mcp.aianytime.net/s/graviola/) — public hosted-server page with setup and current authentication status.
+- [Graviola on mcp.tc](https://mcp.tc/i/graviola) — searchable MCP directory profile with setup and endpoint details.
 - [AIAnytime source record](https://github.com/AIAnytime/Awesome-MCP-Servers/blob/main/servers/graviola.json) — merged directory manifest for the Heuv Technologies registry identity.
 - [Graviola on MCP Harbor](https://ai.mcpharbor.dev/servers/io.github.heuv-technologies/graviola) — public profile synced from the official MCP Registry.
 - [Graviola on AllMCPs](https://allmcps.com/mcp/graviola) · [![AllMCPs directory badge](https://allmcps.com/api/badge/graviola?style=shield)](https://allmcps.com/mcp/graviola) — public listing for the hosted MCP.
@@ -208,6 +210,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola on Indie Hackers](https://www.indiehackers.com/product/graviola)
 - [Graviola on HyzenPro](https://hyzenpro.com/ai-tools-directory/mcp-servers/graviola/)
 - [Graviola on The Fresh Bake](https://thefreshbake.com/baked/graviola)
+- [Graviola in VoltAgent’s official MCP servers list](https://github.com/VoltAgent/official-mcp-servers) — curated reference for MCP server projects.
 
 ## About this repository
 
