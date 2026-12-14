@@ -205,6 +205,7 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 - [Graviola on mcpHQ](https://mcphq.org/servers/graviola/) — public directory profile for the hosted recruiting and B2B prospecting MCP.
 - [Graviola on MeshKore](https://meshkore.com/agent/graviola) — public profile with current workspace pricing and a product link.
 - [Graviola on Awesome MCP Servers](https://mcpservers.org/servers/graviola-dev) — English server profile with the hosted endpoint and a link to graviola.dev.
+- [Graviola vs Apollo vs Juicebox pricing comparison](https://docs.graviola.dev/graviola-vs-apollo-vs-juicebox-pricing-workspace-seat/) — published comparison explains workspace vs seat billing units.
 - [Graviola on MCP Field — Heuv Technologies](https://mcpfield.com/en/servers/heuv-technologies-graviola)
 - [Graviola on AgentAtlas](https://agentatlas.dev/servers/io-github-heuv-technologies-graviola/) — public corporate listing synced from the official MCP Registry, with setup details for Claude Code, Cursor, VS Code, Codex and other MCP clients.
 - [Graviola on Agents Index](https://agentsindex.org/agents/io-github-heuv-technologies-graviola/) — public MCP profile with client setup instructions, OAuth status, and structured product details.
