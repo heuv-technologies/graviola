@@ -185,6 +185,8 @@ For setup across Codex CLI, ChatGPT, Claude, Cursor and Cline, see the [official
 
 ## Public directory listings
 
+- [Graviola on the Raycast Store](https://raycast.com/raycast/model-context-protocol-registry) — published in Raycast’s MCP registry extension; the listing links to the Graviola product page.
+
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.heuv-technologies%2Fgraviola)
 - [Graviola on Electra Index](https://electraindex.com/mcp/graviola-1) — public MCP server profile with current registry facts and key-required endpoint checks.
 - [Graviola on TensorBlock MCP Index](https://mcp-index.tensorblock.co/servers/github-heuv-technologies-graviola-5a0eb675) — directory entry with links to the product website, connection documentation, and hosted endpoint.
