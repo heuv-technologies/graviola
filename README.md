@@ -8,6 +8,14 @@ Graviola is a product of **Heuv Technologies**. Contact: **Toni** — [toni@grav
 
 People search, available contact data and email outreach infrastructure for your own AI. Your assistant plans, evaluates professional evidence and writes; Graviola retrieves data, organizes contacts and runs authorized workflows.
 
+## Plans and pricing
+
+- **Free:** US$0.
+- **Pro:** US$40 per workspace/month when billed monthly, or US$348 per workspace/year when billed annually (US$29/month equivalent).
+- **Enterprise:** custom pricing under an annual contract.
+
+See the [official Graviola product and pricing page](https://graviola.dev/product) for current plan details and limits.
+
 [Website](https://graviola.dev) · [Create an account](https://data.graviola.dev/signup) · [Connect your AI](https://graviola.dev/docs/connect-your-ai) · [Product guide](https://graviola.dev/product)
 
 ## Connect Claude Code
