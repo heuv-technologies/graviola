@@ -2,6 +2,8 @@
 
 # Graviola
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-heuv-technologies-graviola-5a0eb675/badge.svg)](https://www.tensorblock.co/mcp/servers/github-heuv-technologies-graviola-5a0eb675)
+
 Find your next hire. Meet your next customer.
 
 Graviola is a product of **Heuv Technologies**. Contact: **Toni** — [toni@graviola.dev](mailto:toni@graviola.dev).
